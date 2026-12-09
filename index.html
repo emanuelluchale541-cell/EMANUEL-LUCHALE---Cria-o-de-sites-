@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-AO">
 <head>
@@ -9,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
 :root{--fundo:#071426;--cartao:#10243d;--cartao2:#0c1c30;--dourado:#e9c66b;--branco:#fff;--cinza:#c5ced9;--borda:rgba(233,198,107,.2)}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
@@ -105,40 +107,366 @@ footer{padding:35px 0;border-top:1px solid var(--borda);text-align:center}
 footer .logo{margin-bottom:12px}
 footer p{color:var(--cinza);font-size:13px}
 .whatsapp-flutuante{position:fixed;right:18px;bottom:18px;z-index:900;background:#20c768;color:#fff;padding:13px 17px;border-radius:50px;font-size:14px;font-weight:800;box-shadow:0 5px 20px rgba(0,0,0,.3)}
-@media(max-width:800px){section{padding:65px 0}.menu{min-height:68px;flex-wrap:wrap}.menu-toggle{display:block}.links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 16px}.links.aberto{display:flex}.links a{padding:13px 5px;border-top:1px solid var(--borda)}.hero{min-height:auto;padding:85px 0}.sobre-grid,.contacto-grid{grid-template-columns:1fr}.planos{grid-template-columns:1fr}.galeria{grid-template-columns:repeat(2,1fr)}.processo-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.logo{font-size:19px}.hero h1{font-size:39px}.hero p{font-size:15px}.hero-botoes{flex-direction:column}.hero-botoes a{width:100%}.estatisticas{gap:22px}.galeria,.manutencao-grid,.processo-grid{grid-template-columns:1fr}.projecto img{height:220px}.formulario{padding:20px}.preco{font-size:29px}}
-@media(max-width:360px){.container{width:92%}.logo{font-size:17px}.hero h1{font-size:34px}.plano-card{padding:23px 17px}}
+@media(max-width:800px){
+section{padding:65px 0}
+.menu{min-height:68px;flex-wrap:wrap}
+.menu-toggle{display:block}
+.links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 16px}
+.links.aberto{display:flex}
+.links a{padding:13px 5px;border-top:1px solid var(--borda)}
+.hero{min-height:auto;padding:85px 0}
+.sobre-grid,.contacto-grid{grid-template-columns:1fr}
+.planos{grid-template-columns:1fr}
+.galeria{grid-template-columns:repeat(2,1fr)}
+.processo-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+.logo{font-size:19px}
+.hero h1{font-size:39px}
+.hero p{font-size:15px}
+.hero-botoes{flex-direction:column}
+.hero-botoes a{width:100%}
+.estatisticas{gap:22px}
+.galeria,.manutencao-grid,.processo-grid{grid-template-columns:1fr}
+.projecto img{height:220px}
+.formulario{padding:20px}
+.preco{font-size:29px}
+}
+@media(max-width:360px){
+.container{width:92%}
+.logo{font-size:17px}
+.hero h1{font-size:34px}
+.plano-card{padding:23px 17px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="container menu"><a href="#inicio" class="logo">EMANUEL <span>LUCHale</span></a><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuLinks" aria-label="Abrir menu">☰</button><nav class="links" id="menuLinks"><a href="#inicio">Início</a><a href="#sobre">Empresa</a><a href="#servicos">Serviços</a><a href="#manutencao">Manutenção</a><a href="#projectos">Projectos</a><a href="#contacto">Contacto</a></nav></div></header>
+<header>
+<div class="container menu">
+<a href="#inicio" class="logo">EMANUEL <span>LUCHale</span></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuLinks" aria-label="Abrir menu">☰</button>
+<nav class="links" id="menuLinks">
+<a href="#inicio">Início</a>
+<a href="#sobre">Empresa</a>
+<a href="#servicos">Serviços</a>
+<a href="#manutencao">Manutenção</a>
+<a href="#projectos">Projectos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</div>
+</header>
+
 <main>
-<section class="hero" id="inicio"><div class="container"><div class="hero-conteudo"><span class="hero-etiqueta">CRIAÇÃO DE SITES PROFISSIONAIS</span><h1>Transformamos ideias em <span>experiências digitais.</span></h1><p>Desenvolvemos sites modernos, profissionais e adaptados a telemóveis, ajudando empresas e empreendedores a fortalecer a sua presença na internet.</p><div class="hero-botoes"><a href="#servicos" class="btn-dourado">Conhecer os planos</a><a href="#contacto" class="btn-contorno">Solicitar orçamento</a></div><div class="estatisticas"><div class="estatistica"><strong>100%</strong><small>Design responsivo</small></div><div class="estatistica"><strong>24/7</strong><small>Presença online</small></div><div class="estatistica"><strong>∞</strong><small>Possibilidades digitais</small></div></div></div></div></section>
-<section id="sobre"><div class="container sobre-grid"><div class="sobre-texto"><span class="plano-etiqueta">QUEM SOMOS</span><h2>A tua marca merece uma <span>presença digital de excelência.</span></h2><p>A EMANUEL LUCHale é dedicada à criação de sites profissionais para empresas, negócios e empreendedores.</p><p>O nosso objectivo é transformar ideias em soluções digitais modernas, funcionais e acessíveis em diferentes dispositivos.</p><a href="#contacto" class="btn-dourado">Falar connosco</a></div><div class="sobre-destaque"><h3>O nosso compromisso</h3><p>Criar experiências digitais que transmitam confiança, valorizem marcas e facilitem o contacto entre empresas e clientes.</p></div></div></section>
-<section id="servicos"><div class="container"><div class="titulo-secao"><span>OS NOSSOS SERVIÇOS</span><h2>Escolhe o teu plano</h2><p>Soluções digitais para diferentes necessidades e objectivos empresariais.</p></div><div class="planos">
-<article class="plano-card"><span class="plano-etiqueta">Para começar</span><h3>Plano Básico</h3><p class="plano-descricao">Uma presença digital simples e profissional.</p><div class="preco">80.000 Kz<small>Preço de referência</small></div><ul><li>Site de uma página</li><li>Design moderno</li><li>Adaptação para telemóveis</li><li>Botão de WhatsApp</li><li>Informações de contacto</li><li>Publicação do site</li></ul><button class="btn-dourado botao-plano" data-plano="Plano Básico">Solicitar este plano</button></article>
-<article class="plano-card destaque"><span class="plano-etiqueta">Mais completo</span><h3>Plano Profissional</h3><p class="plano-descricao">Para empresas que querem destacar-se online.</p><div class="preco">180.000 Kz<small>Preço de referência</small></div><ul><li>Até 5 páginas</li><li>Design premium</li><li>Adaptação para telemóveis</li><li>Formulário de contacto</li><li>Integração com WhatsApp</li><li>Google Maps</li><li>SEO básico</li></ul><button class="btn-dourado botao-plano" data-plano="Plano Profissional">Solicitar este plano</button></article>
-<article class="plano-card"><span class="plano-etiqueta">Solução avançada</span><h3>Loja Online Premium</h3><p class="plano-descricao">Para negócios que pretendem vender pela internet.</p><div class="preco">350.000 Kz<small>Preço de referência</small></div><ul><li>Loja online</li><li>Catálogo de produtos</li><li>Informações e preços</li><li>Contacto para encomendas</li><li>Design profissional</li><li>Adaptação para telemóveis</li><li>Funcionalidades personalizadas</li></ul><button class="btn-dourado botao-plano" data-plano="Loja Online Premium">Solicitar este plano</button></article>
-</div><p class="nota-planos">Os preços apresentados são valores de referência. Funcionalidades adicionais e necessidades específicas poderão exigir orçamento personalizado.</p></div></section>
-<section id="manutencao"><div class="container"><div class="titulo-secao"><span>APOIO CONTÍNUO</span><h2>Manutenção de Sites</h2><p>Mantemos o teu site actualizado, organizado e preparado para continuar a funcionar.</p></div><div class="manutencao-grid"><article class="manutencao-card"><h3>Manutenção Essencial</h3><div class="preco">25.000 Kz<small>Por mês</small></div><ul><li>Actualização de conteúdos</li><li>Verificação geral do site</li><li>Pequenas correcções</li><li>Apoio técnico básico</li></ul><a href="#contacto" class="btn-contorno">Pedir informação</a></article><article class="manutencao-card"><h3>Manutenção Completa</h3><div class="preco">50.000 Kz<small>Por mês</small></div><ul><li>Actualização de conteúdos</li><li>Verificações periódicas</li><li>Correcções e melhorias</li><li>Apoio técnico prioritário</li><li>Acompanhamento do site</li></ul><a href="#contacto" class="btn-dourado">Pedir informação</a></article></div></div></section>
-<section id="projectos"><div class="container"><div class="titulo-secao"><span>PORTFÓLIO</span><h2>Os nossos projectos</h2><p>Alguns exemplos de trabalhos e soluções digitais desenvolvidos para diferentes negócios.</p></div><div class="galeria">
-<article class="projecto"><img src="emanuel-promocao.webp" alt="Projecto de website empresarial" loading="lazy" decoding="async" width="600" height="400"><div class="projecto-info"><h3>Website Empresarial</h3><p>Apresentação profissional de uma empresa.</p></div></article>
-<article class="projecto"><img src="planos-servicos.webp" alt="Projecto de loja online" loading="lazy" decoding="async" width="600" height="400"><div class="projecto-info"><h3>Loja Online</h3><p>Catálogo digital para apresentação de produtos.</p></div></article>
-<article class="projecto"><img src="on-seguranca-inicio.webp" alt="Website ON Segurança Electrónica" loading="lazy" decoding="async" width="600" height="400"><div class="projecto-info"><h3>ON Segurança</h3><p>Solução digital para serviços de segurança.</p></div></article>
-<article class="projecto"><img src="on-seguranca-formulario.webp" alt="Website de salão de beleza" loading="lazy" decoding="async" width="600" height="400"><div class="projecto-info"><h3>Salão de Beleza</h3><p>Apresentação de serviços e contacto com clientes.</p></div></article>
-<article class="projecto"><img src="emanuel-promocao.webp" alt="Exemplo de design de website" loading="lazy" decoding="async" width="600" height="400"><div class="projecto-info"><h3>Design Digital</h3><p>Interface moderna e adaptada a dispositivos móveis.</p></div></article>
-</div></div></section>
-<section id="processo"><div class="container"><div class="titulo-secao"><span>COMO TRABALHAMOS</span><h2>Do projecto à publicação</h2><p>Um processo simples para transformar a tua ideia num site profissional.</p></div><div class="processo-grid"><article class="processo-card"><div class="processo-numero">01</div><h3>Conversa</h3><p>Conhecemos a tua ideia e os objectivos do negócio.</p></article><article class="processo-card"><div class="processo-numero">02</div><h3>Planeamento</h3><p>Organizamos as páginas, conteúdos e funcionalidades.</p></article><article class="processo-card"><div class="processo-numero">03</div><h3>Desenvolvimento</h3><p>Criamos e testamos o teu site.</p></article><article class="processo-card"><div class="processo-numero">04</div><h3>Publicação</h3><p>Preparamos o site para estar disponível online.</p></article></div></div></section>
-<section id="contacto"><div class="container"><div class="titulo-secao"><span>VAMOS CONVERSAR</span><h2>Solicita o teu orçamento</h2><p>Conta-nos o que precisas. Vamos analisar o teu projecto e conversar sobre a melhor solução.</p></div><div class="contacto-grid"><div class="contacto-info"><h3>Vamos criar algo especial?</h3><p>Entra em contacto para apresentar a tua ideia, esclarecer dúvidas ou solicitar um orçamento.</p><div class="contacto-detalhe"><strong>Marca</strong>EMANUEL LUCHale</div><div class="contacto-detalhe"><strong>Serviço</strong>Criação de Sites e Soluções Digitais</div><div class="contacto-detalhe"><strong>Localização</strong>Angola</div><div class="contacto-detalhe"><strong>WhatsApp</strong>935 110 485</div></div>
-<form class="formulario" id="formContacto" action="https://formsubmit.co/TEU_EMAIL@gmail.com" method="POST"><h3>Fala connosco</h3><input type="hidden" name="_subject" value="Novo pedido de orçamento - EMANUEL LUCHale"><input type="hidden" name="_captcha" value="true"><div class="campo"><label for="nome">Nome completo</label><input type="text" id="nome" name="nome" placeholder="O teu nome" required></div><div class="campo"><label for="email">E-mail</label><input type="email" id="email" name="email" placeholder="O teu e-mail" required></div><div class="campo"><label for="telefone">Telefone / WhatsApp</label><input type="tel" id="telefone" name="telefone" placeholder="O teu número" required></div><div class="campo"><label for="servicoContacto">Serviço pretendido</label><select id="servicoContacto" name="servico" required><option value="">Selecciona um serviço</option><option value="Plano Básico">Plano Básico</option><option value="Plano Profissional">Plano Profissional</option><option value="Loja Online Premium">Loja Online Premium</option><option value="Manutenção Essencial">Manutenção Essencial</option><option value="Manutenção Completa">Manutenção Completa</option><option value="Outro serviço">Outro serviço</option></select></div><div class="campo"><label for="mensagem">Detalhes do projecto</label><textarea id="mensagem" name="mensagem" placeholder="Descreve o que precisas..." required></textarea></div><button type="submit" class="btn-dourado">Enviar pedido</button><p class="nota-formulario">Ao enviar, os dados serão encaminhados para o e-mail configurado no formulário.</p></form></div></div></section>
+<section class="hero" id="inicio">
+<div class="container">
+<div class="hero-conteudo">
+<span class="hero-etiqueta">CRIAÇÃO DE SITES PROFISSIONAIS</span>
+<h1>Transformamos ideias em <span>experiências digitais.</span></h1>
+<p>Desenvolvemos sites modernos, profissionais e adaptados a telemóveis, ajudando empresas e empreendedores a fortalecer a sua presença na internet.</p>
+<div class="hero-botoes">
+<a href="#servicos" class="btn-dourado">Conhecer os planos</a>
+<a href="#contacto" class="btn-contorno">Solicitar orçamento</a>
+</div>
+<div class="estatisticas">
+<div class="estatistica"><strong>100%</strong><small>Design responsivo</small></div>
+<div class="estatistica"><strong>24/7</strong><small>Presença online</small></div>
+<div class="estatistica"><strong>∞</strong><small>Possibilidades digitais</small></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sobre">
+<div class="container sobre-grid">
+<div class="sobre-texto">
+<span class="plano-etiqueta">QUEM SOMOS</span>
+<h2>A tua marca merece uma <span>presença digital de excelência.</span></h2>
+<p>A EMANUEL LUCHale é dedicada à criação de sites profissionais para empresas, negócios e empreendedores.</p>
+<p>O nosso objectivo é transformar ideias em soluções digitais modernas, funcionais e acessíveis em diferentes dispositivos.</p>
+<a href="#contacto" class="btn-dourado">Falar connosco</a>
+</div>
+<div class="sobre-destaque">
+<h3>O nosso compromisso</h3>
+<p>Criar experiências digitais que transmitam confiança, valorizem marcas e facilitem o contacto entre empresas e clientes.</p>
+</div>
+</div>
+</section>
+
+<section id="servicos">
+<div class="container">
+<div class="titulo-secao">
+<span>OS NOSSOS SERVIÇOS</span>
+<h2>Escolhe o teu plano</h2>
+<p>Soluções digitais para diferentes necessidades e objectivos empresariais.</p>
+</div>
+<div class="planos">
+<article class="plano-card">
+<span class="plano-etiqueta">Para começar</span>
+<h3>Plano Básico</h3>
+<p class="plano-descricao">Uma presença digital simples e profissional.</p>
+<div class="preco">80.000 Kz<small>Preço de referência</small></div>
+<ul>
+<li>Site de uma página</li>
+<li>Design moderno</li>
+<li>Adaptação para telemóveis</li>
+<li>Botão de WhatsApp</li>
+<li>Informações de contacto</li>
+<li>Publicação do site</li>
+</ul>
+<button class="btn-dourado botao-plano" data-plano="Plano Básico">Solicitar este plano</button>
+</article>
+
+<article class="plano-card destaque">
+<span class="plano-etiqueta">Mais completo</span>
+<h3>Plano Profissional</h3>
+<p class="plano-descricao">Para empresas que querem destacar-se online.</p>
+<div class="preco">180.000 Kz<small>Preço de referência</small></div>
+<ul>
+<li>Até 5 páginas</li>
+<li>Design premium</li>
+<li>Adaptação para telemóveis</li>
+<li>Formulário de contacto</li>
+<li>Integração com WhatsApp</li>
+<li>Google Maps</li>
+<li>SEO básico</li>
+</ul>
+<button class="btn-dourado botao-plano" data-plano="Plano Profissional">Solicitar este plano</button>
+</article>
+
+<article class="plano-card">
+<span class="plano-etiqueta">Solução avançada</span>
+<h3>Loja Online Premium</h3>
+<p class="plano-descricao">Para negócios que pretendem vender pela internet.</p>
+<div class="preco">350.000 Kz<small>Preço de referência</small></div>
+<ul>
+<li>Loja online</li>
+<li>Catálogo de produtos</li>
+<li>Informações e preços</li>
+<li>Contacto para encomendas</li>
+<li>Design profissional</li>
+<li>Adaptação para telemóveis</li>
+<li>Funcionalidades personalizadas</li>
+</ul>
+<button class="btn-dourado botao-plano" data-plano="Loja Online Premium">Solicitar este plano</button>
+</article>
+</div>
+<p class="nota-planos">Os preços apresentados são valores de referência. Funcionalidades adicionais e necessidades específicas poderão exigir orçamento personalizado.</p>
+</div>
+</section>
+
+<section id="manutencao">
+<div class="container">
+<div class="titulo-secao">
+<span>APOIO CONTÍNUO</span>
+<h2>Manutenção de Sites</h2>
+<p>Mantemos o teu site actualizado, organizado e preparado para continuar a funcionar.</p>
+</div>
+<div class="manutencao-grid">
+<article class="manutencao-card">
+<h3>Manutenção Essencial</h3>
+<div class="preco">25.000 Kz<small>Por mês</small></div>
+<ul>
+<li>Actualização de conteúdos</li>
+<li>Verificação geral do site</li>
+<li>Pequenas correcções</li>
+<li>Apoio técnico básico</li>
+</ul>
+<a href="#contacto" class="btn-contorno">Pedir informação</a>
+</article>
+<article class="manutencao-card">
+<h3>Manutenção Completa</h3>
+<div class="preco">50.000 Kz<small>Por mês</small></div>
+<ul>
+<li>Actualização de conteúdos</li>
+<li>Verificações periódicas</li>
+<li>Correcções e melhorias</li>
+<li>Apoio técnico prioritário</li>
+<li>Acompanhamento do site</li>
+</ul>
+<a href="#contacto" class="btn-dourado">Pedir informação</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="projectos">
+<div class="container">
+<div class="titulo-secao">
+<span>PORTFÓLIO</span>
+<h2>Os nossos projectos</h2>
+<p>Alguns exemplos de trabalhos e soluções digitais desenvolvidos para diferentes negócios.</p>
+</div>
+<div class="galeria">
+<article class="projecto">
+<img src="emanuel-promocao.webp" alt="Projecto de website empresarial" loading="lazy" decoding="async" width="600" height="400">
+<div class="projecto-info">
+<h3>EMANUEL LUCHale</h3>
+<p>Identidade e apresentação dos nossos serviços digitais.</p>
+</div>
+</article>
+
+<article class="projecto">
+<img src="planos-servicos.webp" alt="Planos e serviços digitais" loading="lazy" decoding="async" width="600" height="400">
+<div class="projecto-info">
+<h3>Planos e Serviços</h3>
+<p>Apresentação de soluções e pacotes de criação de sites.</p>
+</div>
+</article>
+
+<article class="projecto">
+<img src="on-seguranca-inicio.webp" alt="Website ON Segurança Electrónica" loading="lazy" decoding="async" width="600" height="400">
+<div class="projecto-info">
+<h3>ON Segurança Electrónica</h3>
+<p>Website empresarial para apresentação de serviços de segurança.</p>
+</div>
+</article>
+
+<article class="projecto">
+<img src="on-seguranca-formulario.webp" alt="Formulário de orçamento ON Segurança" loading="lazy" decoding="async" width="600" height="400">
+<div class="projecto-info">
+<h3>ON Segurança — Orçamentos</h3>
+<p>Contacto e pedidos de orçamento através do site.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="processo">
+<div class="container">
+<div class="titulo-secao">
+<span>COMO TRABALHAMOS</span>
+<h2>Do projecto à publicação</h2>
+<p>Um processo simples para transformar a tua ideia num site profissional.</p>
+</div>
+<div class="processo-grid">
+<article class="processo-card">
+<div class="processo-numero">01</div>
+<h3>Conversa</h3>
+<p>Conhecemos a tua ideia e os objectivos do negócio.</p>
+</article>
+<article class="processo-card">
+<div class="processo-numero">02</div>
+<h3>Planeamento</h3>
+<p>Organizamos as páginas, conteúdos e funcionalidades.</p>
+</article>
+<article class="processo-card">
+<div class="processo-numero">03</div>
+<h3>Desenvolvimento</h3>
+<p>Criamos e testamos o teu site.</p>
+</article>
+<article class="processo-card">
+<div class="processo-numero">04</div>
+<h3>Publicação</h3>
+<p>Preparamos o site para estar disponível online.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="contacto">
+<div class="container">
+<div class="titulo-secao">
+<span>VAMOS CONVERSAR</span>
+<h2>Solicita o teu orçamento</h2>
+<p>Conta-nos o que precisas. Vamos analisar o teu projecto e conversar sobre a melhor solução.</p>
+</div>
+<div class="contacto-grid">
+<div class="contacto-info">
+<h3>Vamos criar algo especial?</h3>
+<p>Entra em contacto para apresentar a tua ideia, esclarecer dúvidas ou solicitar um orçamento.</p>
+<div class="contacto-detalhe"><strong>Marca</strong>EMANUEL LUCHale</div>
+<div class="contacto-detalhe"><strong>Serviço</strong>Criação de Sites e Soluções Digitais</div>
+<div class="contacto-detalhe"><strong>Localização</strong>Angola</div>
+<div class="contacto-detalhe"><strong>WhatsApp</strong>935 110 485</div>
+</div>
+
+<form class="formulario" id="formContacto" action="https://formsubmit.co/emanuelluchale541@gmail.com" method="POST">
+<h3>Fala connosco</h3>
+<input type="hidden" name="_subject" value="Novo pedido de orçamento - EMANUEL LUCHale">
+<input type="hidden" name="_captcha" value="true">
+
+<div class="campo">
+<label for="nome">Nome completo</label>
+<input type="text" id="nome" name="nome" placeholder="O teu nome" required>
+</div>
+
+<div class="campo">
+<label for="email">E-mail</label>
+<input type="email" id="email" name="email" placeholder="O teu e-mail" required>
+</div>
+
+<div class="campo">
+<label for="telefone">Telefone / WhatsApp</label>
+<input type="tel" id="telefone" name="telefone" placeholder="O teu número" required>
+</div>
+
+<div class="campo">
+<label for="servicoContacto">Serviço pretendido</label>
+<select id="servicoContacto" name="servico" required>
+<option value="">Selecciona um serviço</option>
+<option value="Plano Básico">Plano Básico</option>
+<option value="Plano Profissional">Plano Profissional</option>
+<option value="Loja Online Premium">Loja Online Premium</option>
+<option value="Manutenção Essencial">Manutenção Essencial</option>
+<option value="Manutenção Completa">Manutenção Completa</option>
+<option value="Outro serviço">Outro serviço</option>
+</select>
+</div>
+
+<div class="campo">
+<label for="mensagem">Detalhes do projecto</label>
+<textarea id="mensagem" name="mensagem" placeholder="Descreve o que precisas..." required></textarea>
+</div>
+
+<button type="submit" class="btn-dourado">Enviar pedido</button>
+<p class="nota-formulario">Ao enviar, os dados serão encaminhados para o e-mail configurado no formulário.</p>
+</form>
+</div>
+</div>
+</section>
 </main>
-<footer><div class="container"><div class="logo">EMANUEL <span>LUCHale</span></div><p>Criação de Sites | Design Digital | Soluções Online</p><p style="margin-top:12px">© <span id="ano"></span> EMANUEL LUCHale. Todos os direitos reservados.</p></div></footer>
-<a class="whatsapp-flutuante" href="https://wa.me/244935110485?text=Olá%2C%20quero%20solicitar%20um%20orçamento%20para%20um%20site." target="_blank" rel="noopener noreferrer" aria-label="Contactar pelo WhatsApp">WhatsApp</a>
+
+<footer>
+<div class="container">
+<div class="logo">EMANUEL <span>LUCHale</span></div>
+<p>Criação de Sites | Design Digital | Soluções Online</p>
+<p style="margin-top:12px">© <span id="ano"></span> EMANUEL LUCHale. Todos os direitos reservados.</p>
+</div>
+</footer>
+
+<a class="whatsapp-flutuante" href="https://wa.me/244935110485?text=Ol%C3%A1%2C%20quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener noreferrer" aria-label="Contactar pelo WhatsApp">WhatsApp</a>
+
 <script>
-const menuToggle=document.getElementById("menuToggle");const menuLinks=document.getElementById("menuLinks");
-menuToggle.addEventListener("click",function(){const aberto=menuLinks.classList.toggle("aberto");menuToggle.setAttribute("aria-expanded",aberto);menuToggle.setAttribute("aria-label",aberto?"Fechar menu":"Abrir menu");menuToggle.textContent=aberto?"✕":"☰";});
-document.querySelectorAll("#menuLinks a").forEach(function(link){link.addEventListener("click",function(){menuLinks.classList.remove("aberto");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Abrir menu");menuToggle.textContent="☰";});});
-document.querySelectorAll(".botao-plano").forEach(function(botao){botao.addEventListener("click",function(){const plano=botao.getAttribute("data-plano");const campoServico=document.getElementById("servicoContacto");campoServico.value=plano;document.getElementById("contacto").scrollIntoView({behavior:"smooth"});});});
+const menuToggle=document.getElementById("menuToggle");
+const menuLinks=document.getElementById("menuLinks");
+
+menuToggle.addEventListener("click",function(){
+const aberto=menuLinks.classList.toggle("aberto");
+menuToggle.setAttribute("aria-expanded",aberto);
+menuToggle.setAttribute("aria-label",aberto?"Fechar menu":"Abrir menu");
+menuToggle.textContent=aberto?"✕":"☰";
+});
+
+document.querySelectorAll("#menuLinks a").forEach(function(link){
+link.addEventListener("click",function(){
+menuLinks.classList.remove("aberto");
+menuToggle.setAttribute("aria-expanded","false");
+menuToggle.setAttribute("aria-label","Abrir menu");
+menuToggle.textContent="☰";
+});
+});
+
+document.querySelectorAll(".botao-plano").forEach(function(botao){
+botao.addEventListener("click",function(){
+const plano=botao.getAttribute("data-plano");
+const campoServico=document.getElementById("servicoContacto");
+campoServico.value=plano;
+document.getElementById("contacto").scrollIntoView({behavior:"smooth"});
+});
+});
+
 document.getElementById("ano").textContent=new Date().getFullYear();
 </script>
 </body>
